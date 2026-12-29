@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Đăng nhập — RyukiPcShop</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600;700&family=Red+Hat+Display:wght@600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/style.css">
+</head>
+
+<body>
+  <header class="container auth-header">
+    <a href="../index.html" class="logo">
+      <img src="../assets/images/logo.png" alt="Logo RyukiPcShop">
+      <span>RyukiPcShop</span>
+    </a>
+    <a href="../index.html" class="back-link">← Quay lại Trang chủ </a>
+  </header>
+  <main class="auth-main">
+    <section class="auth-box">
+      <div class="auth-title">
+        <h1>Chào mừng trở lại</h1>
+        <p>Đăng nhập để theo dõi đơn hàng, bảo hành và cấu hình đã lưu. </p>
+      </div>
+      <div class="auth-tabs">
+
+        <a href="login.html" class="active">Đăng nhập </a>
+        <a href="signup.html">Đăng ký </a>
+      </div>
+      <form class="auth-form">
+        <div class="form-group">
+          <label for="login-email">Email hoặc Số điện thoại</label>
+
+          <input id="login-email" type="text" required placeholder="nguyen.minh@example.com">
+        </div>
+        <div class="form-group">
+          <div class="label-row">
+            <label for="login-password">Mật khẩu</label>
+            <a href="#" class="forgot-link">Quên mật khẩu? </a>
+          </div>
+          <input id="login-password" type="password" required placeholder="Nhập mật khẩu">
+        </div>
+        <label class="checkbox-row">
+          <input type="checkbox">
+          <span>Ghi nhớ đăng nhập</span>
+        </label>
+        <button type="submit" class="auth-submit">Đăng nhập</button>
+      </form>
+      <p class="auth-switch">Chưa có tài khoản? <a href="signup.html">Đăng ký ngay </a></p>
+    </section>
+
+  </main>
+  <footer class="container auth-footer">
+    <p>© 2026 RyukiPcShop. Bảo lưu mọi quyền.</p>
+  </footer>
+</body>
+
+</html>
